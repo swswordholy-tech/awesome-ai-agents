@@ -8,6 +8,12 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [ViralForge](https://github.com/fendouai/ViralForge) to 🎨 Creative Agents
 - Added [Nuttle](https://github.com/shiyue1250/nuttle) to Emerging
 - Added [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) to Emerging
+- Added [Alook](https://github.com/alookai/alook) to 🌟 Core Frameworks
+- Added [MartLLM](https://github.com/AL-Global-Org/martllm) to Emerging
+- Added [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) to Emerging
+- Added [OmegaStar](https://github.com/itsfutsy/OmegaStar) to Emerging
+- Added [SignalCheckerHQ MCP](https://github.com/signalcheckerhq/mcp-server) to Emerging
+- Added [Superaligned](https://github.com/superaligned-to/superaligned) to Emerging
 
 ## 2026-12-26
 
